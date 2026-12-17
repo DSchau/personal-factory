@@ -13,3 +13,7 @@ allowBuilds:
   onnxruntime-node: true
   protobufjs: true
   utf-8-validate: true
+
+overrides:
+  '@mastra/deployer': 1.87.0
+  '@mastra/server': 1.87.0

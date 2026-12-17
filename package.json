@@ -19,14 +19,14 @@
     "node": ">=22.19.0"
   },
   "dependencies": {
-    "@mastra/core": "1.90.0",
-    "@mastra/factory": "0.35.0",
-    "@mastra/pg": "1.41.0",
+    "@mastra/core": "0.0.0-host-default-model-20261217211019",
+    "@mastra/factory": "0.0.0-host-default-model-20261217211019",
+    "@mastra/pg": "0.0.0-host-default-model-20261217211019",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "mastra": "1.44.0",
+    "mastra": "0.0.0-host-default-model-20261217211019",
     "typescript": "^7.1.2"
   }
 }

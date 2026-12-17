@@ -1,9 +1,7 @@
 packages:
   - .
 
-minimumReleaseAgeExclude:
-  - '@mastra/*'
-  - mastra
+minimumReleaseAge: 0
 
 allowBuilds:
   '@google/genai': true
